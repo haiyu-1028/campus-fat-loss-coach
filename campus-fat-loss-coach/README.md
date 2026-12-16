@@ -78,6 +78,22 @@ cp SKILL.md SKILL-EN.md ~/Doubao/skills/campus-fat-loss-coach/
 
 `install.sh` 仅适用于 macOS / Linux，不要直接在 Windows 上跑。
 
+### 方式三：手机（不需要装任何东西）
+
+手机上读不到本地技能目录，所以走「粘进指令」这条路。有两个版本，按需要选：
+
+| 版本 | 文件 | 篇幅 | 内容 |
+|---|---|---|---|
+| 全量版 | [`mobile/SKILL-full.md`](mobile/SKILL-full.md) | 约 4600 字符 | 与 SKILL.md 一致，含完整菜品库、运动方案、安全阀；表格已压成单行 |
+| 精简版 | [`mobile/SKILL-mobile.md`](mobile/SKILL-mobile.md) | 约 840 字符 | 只保留算目标、认菜单、记账、周复盘 |
+
+步骤：
+1. 打开对应文件，复制「---」以下的正文；
+2. 手机豆包新建自己的智能体，粘进「人设与指令」，保存；
+3. 以后打开这个智能体，拍菜单、报餐次都能用。
+
+先试全量版。如果输入框有字数限制、粘贴被截断，就退回精简版；日常只用来记账和认菜单的话，精简版够用。
+
 ---
 
 ## 快速开始
@@ -113,6 +129,9 @@ campus-fat-loss-coach/
 ├── UPLOAD.md             # 上传到 GitHub 的步骤
 ├── LICENSE               # CC BY-NC 4.0 + 附加条款
 ├── install.sh            # macOS / Linux 安装脚本
+├── mobile/
+│   ├── SKILL-full.md     # 全量版指令（约 4600 字符，含完整菜品库）
+│   └── SKILL-mobile.md   # 精简版指令（约 840 字符）
 ├── examples/
 │   ├── 食堂菜单识别示例.md
 │   └── 一日账本示例.md
