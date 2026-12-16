@@ -76,7 +76,7 @@ html, body {
   display: flex;
   align-items: baseline;
   gap: 28px;
-  padding: 38px 0;
+  padding: 26px 0;
   border-bottom: 2px solid #E2DCD0;
 }
 .stat-row:first-child { border-top: 2px solid #E2DCD0; }
